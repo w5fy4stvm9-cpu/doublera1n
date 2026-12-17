@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [34306](https://github.com/34306) project's [doublera1n](https://github.com/34306/doublera1n). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # doublera1n: jailbreak your iPhone 11/SE2 by using a new data volume
 
 > [!CAUTION]
